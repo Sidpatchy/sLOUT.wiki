@@ -1,0 +1,1 @@
+sLOUT is a small library made by Sidpatchy to help speed some things up or just make them a little bit less tedious.
